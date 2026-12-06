@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Ajay Chauhan 👋</h1>
 <p align="center">
-  <strong>MCA Student @ TIMSCDR (University of Mumbai) | Full-Stack Java &amp; Python ML Developer | Cybersecurity Enthusiast</strong>
+  <strong>Full-Stack Java (Spring Boot) &amp; Python ML Developer | Cybersecurity &amp; Network Defense Enthusiast</strong>
 </p>
 
 <p align="center">
@@ -12,9 +12,9 @@
 ---
 
 ### About Me
-- 🎓 Pursuing **Master of Computer Applications (MCA)** at **Thakur Institute of Management Studies, Career Development & Research (TIMSCDR), Mumbai**.
-- 🛡️ Building **SIDS GUARD** — a full-stack **Smart Intrusion Detection & Autonomous Prevention System** combining Spring Boot 4, JWT Security, MySQL, and Python Scikit-Learn ML (`91%` accuracy on real UNSW-NB15 & NSL-KDD traffic).
-- 🌱 Exploring enterprise backend engineering, network security automation, and applied machine learning.
+- 💻 Full-stack software developer specializing in **Java, Spring Boot, REST API Security (JWT/RBAC), MySQL**, and **Python Machine Learning (FastAPI &amp; Scikit-Learn)**.
+- 🛡️ Built **SIDS GUARD** — a personal full-stack **Smart Intrusion Detection &amp; Autonomous Prevention System** trained on `218,305` real network flow records (`UNSW-NB15` &amp; `NSL-KDD`) with `91%` accuracy.
+- 🚀 Exploring scalable backend engineering, automated intrusion prevention, and high-throughput data processing.
 
 ---
 
